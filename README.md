@@ -15,7 +15,7 @@ Systemet er udviklet som et Minimum Viable Product (MVP) og inkluderer følgende
 * **Notifikationer:** Systemet sender e-mail notifikationer (via Power Automate), når der sker ændringer i opgaver.
 * **Admin Dashboard:** Et overblikspanel til administrationen, der viser status, kronologi og eventuelle forsinkelser på opgaver.
 
-## 🛠️ Teknologioverblik
+## Teknologioverblik
 
 Løsningen er bygget på principperne fra Clean Architecture og Domain-Driven Design (DDD) og er opdelt i to separate repositorier:
 
@@ -36,7 +36,7 @@ Løsningen er bygget på principperne fra Clean Architecture og Domain-Driven De
 * **Automatisering:** Power Automate (til e-mail notifikationer)
 * **Test:** NUnit
 
-## 🧑‍💻 Teamet
+## Teamet
 
 * Daniel Vuust
 * Rasmus Thougaard
